@@ -1,0 +1,35 @@
+Hemera is an open-source Virtual Intelligent System aggregating some more advanced Artificial Intelligence Technologies (speech synthesis, speech recognition, form recognition, motion recognition ...), with applications in daily tasks, domotics and robotics.<br />
+It is developed under [http://www.gnu.org/licenses/gpl.html GNU General Public License version 3.0 (GPLv3)].<br />
+[[Hemera:About|Read more]] ...
+<br /><br />
+{| border="0" | width="80%" | align="center" | cellpadding="5" | cellspacing="5"
+! valign=top width="25%" align="center" bgcolor="cyan"|'''[[:Category:User/en |Users]]'''
+! valign=top width="25%" align="center" bgcolor="lightgrey"|'''[[:Category:Admin/en |System administrators]]'''
+! valign=top width="25%" align="center" bgcolor="lightgreen"|'''[[:Category:Developer/en |Developers]]'''
+! valign=top width="25%" align="center" bgcolor="orange"|'''[[:Category:Advanced |Advanced users]]'''
+|-
+| valign=top width="25%" align="center" | [[Hemera:Features |Features]]<br/>
+[[Hemera:QuickStart |Quick Start]]<br/>
+[[Hemera:UserGuide |User Guide]]<br/>
+[[Troubleshooting]]<br/>
+[https://sourceforge.net/projects/hemerais/forums/forum/1202771 Help Forum]
+| valign=top width="25%" align="center" | [[Hemera:Install |Install Hemera]]<br/>
+[[Third-party |Install third-party tools]]<br/>
+[[Hemera:Upgrade |Upgrade Hemera]]
+| valign=top width="25%" align="center" | [[Hemera:Install_for_developer |Get Hemera source code]]<br />
+[[Third-party:List:Development |List of development and Build Tools]]<br/>
+[https://github.com/bertrand-benoit/hemerais/blob/master/Hemera/ChangeLog Main project ChangeLog]<br/>
+[[Hemera:Perspectives |Perspectives]]
+| valign=top width="25%" align="center" | [[Third-party:List |List of third-party Tools]]<br/>
+[[Third-party:SpeechRecognition:Models:create |Create your own Speech Recognition Models]]
+|}
+
+<br />
+For greater efficiency, documentation is compounded of distinct parts for specific categories of users:
+* '''System administrators''': information are usually dedicated to users having root access on computer -> such users can perform a global installation of Hemera to be available for several standard users
+* '''Standard users''' (or simply '''Users'''): information are dedicated to users of Hemera (which must have been installed) -> such users can also perform a local installation of Hemera for personal purposes
+* '''Developers''': information are dedicated to developers and contributors of Hemera
+* '''Advanced users''': information are dedicated to users willing to user advanced features or to improve efficiencies of Hemera (e.g. create adapted speech recognition models)
+<br />
+
+[[Category:HemeraBook/en]]
