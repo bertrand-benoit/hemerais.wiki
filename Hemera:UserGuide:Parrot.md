@@ -9,7 +9,7 @@ Beyond the fun of this mode, it allows you to check quality of
 recognition of your voice.
 If there is too much difference between what you say and what you hear,
 you should create/adapt your own [speech recognition
-models](/Third-party:SpeechRecognition:Models:create "wikilink").
+models|Third-party:SpeechRecognition:Models:create]].
 
 
 **To activate this mode**, say
@@ -28,7 +28,7 @@ For English or French languages
 ` mode normal`
 
 
-Back to [User Guide](/Hemera:UserGuide "wikilink")
+Back to [[User Guide|Hemera:UserGuide]]
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:user/en](/Category:user/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:user/en|Category:user/en]]

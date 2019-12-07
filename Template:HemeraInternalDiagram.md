@@ -6,8 +6,8 @@ permalink: /Template:HemeraInternalDiagram/
 <center>
 
 Simplified diagram of Hemera internal
-[<File:HemeraInternal.png>](/File:HemeraInternal.png "wikilink")
+[<File:HemeraInternal.png>](/File:HemeraInternal.png]]
 
 </center>
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]

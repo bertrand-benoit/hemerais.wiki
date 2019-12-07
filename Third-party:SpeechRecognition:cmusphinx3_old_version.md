@@ -9,7 +9,7 @@ If you face this situation, it is recommended to compile as ix86 even on
 x86_64 bits OS using specific options.
 
 To begin, you need to prepare your [computer for compiling source
-code](/Third-party:Prepare_to_compile_Source#Needed_packages "wikilink").
+code|Third-party:Prepare_to_compile_Source#Needed_packages]].
 
 Then, you can get the source code:
 
@@ -23,7 +23,7 @@ Then, you can get the source code:
 ` So it is recommended to compile as ix86 even on x86_64 bits OS using specific options`
 
 For that, you need [additional
-packages](/Third-party:Prepare_to_compile_Source#Additional_packages_for_compiling_i686_version_on_x86_64_Operating_System "wikilink").
+packages|Third-party:Prepare_to_compile_Source#Additional_packages_for_compiling_i686_version_on_x86_64_Operating_System]].
 
 sphinxbase compilation instructions (libraries will be available in
 src/libsphinxbase/.libs):
@@ -40,7 +40,7 @@ src/programs):
 **`WARNING`**`: to have case sensitive dictionary (which is requested with LIUM models), you must patch the source code`
 
 ` cd ../sphinx3`
-` patch -N -p1 -s src/libs3decoder/libdict/dict.c < `[`HEMERA_TP_PATH`](/Appendix#HEMERA_TP_PATH "wikilink")`/speechRecognition/misc/sphinx3_caseSensitive.patch`
+` patch -N -p1 -s src/libs3decoder/libdict/dict.c < `[`HEMERA_TP_PATH`](/Appendix#HEMERA_TP_PATH]]`/speechRecognition/misc/sphinx3_caseSensitive.patch`
 ` ./autogen.sh`
 ` ./configure CFLAGS="-m32" LDFLAGS="-m32 -L/usr/lib"`
 ` make -s`
@@ -53,9 +53,9 @@ SphinxTrain compilation instructions:
 ` cd ../SphinxTrain`
 ` ./configure CFLAGS="-m32" LDFLAGS="-m32 -L/usr/lib"`
 ` make -s`
-` cp bin*/wave2feat `[`HEMERA_TP_PATH`](/Appendix#HEMERA_TP_PATH "wikilink")`/speechRecognition/bin`
+` cp bin*/wave2feat `[`HEMERA_TP_PATH`](/Appendix#HEMERA_TP_PATH]]`/speechRecognition/bin`
 
 `-> check/update the `**`hemera.core.speechRecognition.soundFeatureCreator.*`**` configuration elements`
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:admin/en](/Category:admin/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:admin/en|Category:admin/en]]

@@ -23,8 +23,8 @@ Language model
     and LD_LIBRARY_PATH to use your version of sphinx_lm_convert
     (adapt the path if needed)
 
-`export LD_LIBRARY_PATH=`[`HEMERA_TP_PATH`](/Appendix#HEMERA_TP_PATH "wikilink")`/_fromSource/sphinxbase/src/libsphinxbase/.libs:$LD_LIBRARY_PATH`
-`export PATH=`[`HEMERA_TP_PATH`](/Appendix#HEMERA_TP_PATH "wikilink")`/_fromSource/sphinxbase/src/sphinx_lmtools/.libs:$PATH `
+`export LD_LIBRARY_PATH=`[`HEMERA_TP_PATH`](/Appendix#HEMERA_TP_PATH]]`/_fromSource/sphinxbase/src/libsphinxbase/.libs:$LD_LIBRARY_PATH`
+`export PATH=`[`HEMERA_TP_PATH`](/Appendix#HEMERA_TP_PATH]]`/_fromSource/sphinxbase/src/sphinx_lmtools/.libs:$PATH `
 
 -   convert language model file in UTF-8 (using sphinx_lm_convert
     which supports utf8 encoding, which is NOT the case of
@@ -34,8 +34,8 @@ Language model
 
 -   move language model file
 
-` mkdir -p `[`HEMERA_TP_PATH`](/Appendix#HEMERA_TP_PATH "wikilink")`/speechRecognition/data/models/language/lium/3g/`
-` mv trigram_LM.DMP.utf8 `[`HEMERA_TP_PATH`](/Appendix#HEMERA_TP_PATH "wikilink")`/speechRecognition/data/models/language/lium/3g/`
+` mkdir -p `[`HEMERA_TP_PATH`](/Appendix#HEMERA_TP_PATH]]`/speechRecognition/data/models/language/lium/3g/`
+` mv trigram_LM.DMP.utf8 `[`HEMERA_TP_PATH`](/Appendix#HEMERA_TP_PATH]]`/speechRecognition/data/models/language/lium/3g/`
 
 -   Check/update the following configuration elements:
 
@@ -57,8 +57,8 @@ Lexical model
 
 -   move lexical model files
 
-`mkdir -p `[`HEMERA_TP_PATH`](/Appendix#HEMERA_TP_PATH "wikilink")`/speechRecognition/data/models/lexical/lium/`
-`mv fillers_dict.utf8 words_dict.utf8 `[`HEMERA_TP_PATH`](/Appendix#HEMERA_TP_PATH "wikilink")`/speechRecognition/data/models/lexical/lium/`
+`mkdir -p `[`HEMERA_TP_PATH`](/Appendix#HEMERA_TP_PATH]]`/speechRecognition/data/models/lexical/lium/`
+`mv fillers_dict.utf8 words_dict.utf8 `[`HEMERA_TP_PATH`](/Appendix#HEMERA_TP_PATH]]`/speechRecognition/data/models/lexical/lium/`
 
 -   Check/update the following configuration elements:
 
@@ -72,11 +72,11 @@ Acoustic model
 -   download [acoustic
     model](http://liumtools.univ-lemans.fr/speechLIUMtools/Downloads/acoustic_resources/lium_acoustic_models.tgz)
 -   uncompress in
-    [HEMERA_TP_PATH](/Appendix#HEMERA_TP_PATH "wikilink")/speechRecognition/data/models/acoustic
+    [HEMERA_TP_PATH](/Appendix#HEMERA_TP_PATH]]/speechRecognition/data/models/acoustic
 -   rename lium_acoustic_models as lium
 -   Check/update the following configuration elements:
 
 **`hemera.core.speechRecognition.sphinx3.acousticModel.*`**
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:admin/en](/Category:admin/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:admin/en|Category:admin/en]]

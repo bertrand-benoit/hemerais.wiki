@@ -10,7 +10,7 @@ permalink: /Third-party:Web/
 *Since Hemera v0.2.*
 
 =Tomcat availability= Hemera Web services module uses [several
-third-party tools](/Third-party:List:Web "wikilink"), including [Apache
+third-party tools|Third-party:List:Web]], including [Apache
 Struts 2](http://struts.apache.org/) and [Apache
 Tomcat](http://tomcat.apache.org/).
 All third-party tools used by the web services module are embedded, but
@@ -35,7 +35,7 @@ for Hemera, it is **recommended** to:
     distribution](http://tomcat.apache.org/download-70.cgi) of Apache
     Tomcat **7 or later**
 -   uncompress the archive under
-    [HEMERA_TP_PATH](/Appendix#HEMERA_TP_PATH "wikilink")/webServices/bin/
+    [HEMERA_TP_PATH](/Appendix#HEMERA_TP_PATH]]/webServices/bin/
 -   create a symbolic link named **tomcat** to the just created
     directory (e.g. *apache-tomcat-7.0.12*)
 
@@ -63,7 +63,7 @@ For instance, you can add this line:
 
 ==Hemera configuration== After the installation of the version of your
 choice, check/update the following [configuration
-elements](/Appendix#Configuration_file "wikilink")
+elements](/Appendix#Configuration_file]]
 
 **`hemera.web.tomcat.*`**
 
@@ -71,13 +71,13 @@ elements](/Appendix#Configuration_file "wikilink")
 ==Automatic start/stop== In case of local installation of a binary
 version, Hemera start/stop system can manage Tomcat start/stop.
 If activated it will look for
-[HEMERA_TP_PATH](/Appendix#HEMERA_TP_PATH "wikilink")/webServices/bin/tomcat/bin/startup.sh
+[HEMERA_TP_PATH](/Appendix#HEMERA_TP_PATH]]/webServices/bin/tomcat/bin/startup.sh
 (and shutdown.sh); if not found a warning (NOT fatal) will be printed.
 For that, check/update the following [configuration
-element](/Appendix#Configuration_file "wikilink")
+element](/Appendix#Configuration_file]]
 
 **`hemera.run.activation.tomcat`**
 
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:admin/en](/Category:admin/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:admin/en|Category:admin/en]]

@@ -13,9 +13,9 @@ requirements
 ============
 
 Ensure to have installed [SoX v14.2 or
-later](/Third-party:Global#SoX_v14.2.2B "wikilink"); then check/update
+later|Third-party:Global#SoX_v14.2.2B]]; then check/update
 the following [configuration
-elements](/Appendix#Configuration_file "wikilink")
+elements](/Appendix#Configuration_file]]
 
 **`hemera.core.speechRecognition.soundRecorder.*`**
 **`hemera.core.speechRecognition.soundConverter.*`**
@@ -32,19 +32,19 @@ sphinx3 mode
 **RedHat-based distributions**
 yum install cmusphinx3
 Check/update the following [configuration
-elements](/Appendix#Configuration_file "wikilink") (See [binary and
+elements](/Appendix#Configuration_file]] (See [binary and
 library
-paths](/Appendix#Binary_and_Library_paths_configuration "wikilink")):
+paths](/Appendix#Binary_and_Library_paths_configuration]]):
 
 **`hemera.core.speechRecognition.tool.*`**
 
 ### From source
 
 To begin, you need to prepare your [computer for compiling source
-code](/Third-party:Prepare_to_compile_Source#Needed_packages "wikilink").
+code|Third-party:Prepare_to_compile_Source#Needed_packages]].
 
 **Trick**: you should put source in
-***[HEMERA_TP_PATH](/Appendix#HEMERA_TP_PATH "wikilink")/_fromSource***
+***[HEMERA_TP_PATH](/Appendix#HEMERA_TP_PATH]]/_fromSource***
 which has been created to help you keeping track on third-party tools
 you have installed for Hemera, and for more ease updating configuration
 file (sample gives ready-to-use paths)
@@ -80,9 +80,9 @@ file (sample gives ready-to-use paths)
 ` make -s`
 
 -   check/update [configuration
-    file](/Appendix#Configuration_file "wikilink") 1/2 (See [binary and
+    file](/Appendix#Configuration_file]] 1/2 (See [binary and
     library
-    paths](/Appendix#Binary_and_Library_paths_configuration "wikilink")):
+    paths](/Appendix#Binary_and_Library_paths_configuration]]):
     -   add following paths, separated by colon, to **hemera.path.bin**
         (or get everything from configuration file sample):
         -   _fromSource/SphinxTrain/bin\*
@@ -94,10 +94,7 @@ file (sample gives ready-to-use paths)
         -   _fromSource/sphinx3/src/programs/.libs
         -   _fromSource/sphinx3/src/libs3decoder/.libs
 
-<!-- -->
-
--   check/update [configuration
-    file](/Appendix#Configuration_file "wikilink") 2/2:
+-   check/update [[configuration file](/Appendix#Configuration_file]] 2/2:
 
 **`hemera.core.speechRecognition.tool.*`**
 **`hemera.core.speechRecognition.soundFeatureCreator.*`**
@@ -108,16 +105,16 @@ Models
 ------
 
 Any models must be encoded in
-[UTF-8](/Hemera:Install#UTF-8 "wikilink").
+[[UTF-8|Hemera:Install#UTF-8]].
 For better efficiencies, you should [create your own
-models](/Third-party:SpeechRecognition:Models:create "wikilink").
+models|Third-party:SpeechRecognition:Models:create]].
 
 As quick start, you may install existing models; theoretically you can
 use any model compatible with sphinx3.
 
 This is specific instructions for tested models:
-[English](/Third-party:SpeechRecognition:Models:en "wikilink"),
-[French](/Third-party:SpeechRecognition:Models:fr "wikilink")
+[[English|Third-party:SpeechRecognition:Models:en]],
+[[French|Third-party:SpeechRecognition:Models:fr]]
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:admin/en](/Category:admin/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:admin/en|Category:admin/en]]

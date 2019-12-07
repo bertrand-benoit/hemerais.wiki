@@ -203,5 +203,5 @@ At anytime to check global configuration, you can launch:
     05/11/11 22:37.30 [plugin:search] Checking 'hemera.core.command.general.fileSplitter.path' ... OK
     05/11/11 22:37.30 [plugin:search] Checking 'hemera.core.command.search.url' ... OK
 
-[[Category:HemeraBook/en|Category:HemeraBook/en]]
-[[Category:admin/en|Category:admin/en]]
+[[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[[Category:admin/en|Category:admin/en]]

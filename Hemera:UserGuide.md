@@ -9,13 +9,12 @@ Introduction
 ============
 
 **System administrator** must have installed
-[Hemera](/Hemera:Install "wikilink"), and [third-party
-tools](/Third-party "wikilink").
+[[Hemera|Hemera:Install]], and [[third-party tools|Third-party]].
 **Trick**: if it is not the case, **Standard user** can perform a local
 installation (usually in **\~/hemera**).
 
 All command lines are given assuming Hemera scripts are [available in
-**PATH**](/Appendix#Hemera_scripts_availability "wikilink").
+**PATH**](/Appendix#Hemera_scripts_availability]].
 
 Preparation
 ===========
@@ -24,17 +23,16 @@ Preparation
 
 `checkConfig.sh`
 
--   ensure your [hardware](/Hemera:UserGuide:Hardware "wikilink") works
+-   ensure your [[hardware|Hemera:UserGuide:Hardware]] works
 
 <!-- -->
 
--   ensure everything works together, performing [quick
-    tests](/Hemera:QuickStart "wikilink")
+-   ensure everything works together, performing [[quick tests|Hemera:QuickStart]]
 
 Enjoy Hemera
 ============
 
--   [start Hemera](/Hemera:UserGuide:Hemera "wikilink") (and learn to
+-   [[start Hemera|Hemera:UserGuide:Hemera]] (and learn to
     status and stop)
 
 
@@ -45,12 +43,11 @@ Now, you can control Hemera with your voice:
 
 <!-- -->
 
--   play with [parrot mode](/Hemera:UserGuide:Parrot "wikilink")
+-   play with [[parrot mode|Hemera:UserGuide:Parrot]]
 
 <!-- -->
 
--   use one of [recognized
-    commands](/Hemera:UserGuide:Commands "wikilink")
+-   use one of [[recognized commands|Hemera:UserGuide:Commands]]
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:user/en](/Category:user/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:user/en|Category:user/en]]

@@ -11,13 +11,12 @@ Introduction
 ============
 
 **System administrator** must have installed
-[Hemera](/Hemera:Install "wikilink"), and [third-party
-tools](/Third-party "wikilink").
+[[Hemera|Hemera:Install]], and [[third-party tools|Third-party]].
 **Trick**: if it is not the case, **Standard user** can perform a local
 installation (usually in **\~/hemera**).
 
 All command lines are given assuming Hemera scripts are [available in
-**PATH**](/Appendix#Hemera_scripts_availability "wikilink").
+**PATH**](/Appendix#Hemera_scripts_availability]].
 
 =Quick help= To have quick help, you can use the help.sh script.
 Output sample:
@@ -106,8 +105,8 @@ Output sample:
     17/05/11 18:33.50  [manageSound]  Checking 'hemera.core.speech.soundPlayer.options' ... OK
 
 
-=Quick sound check= After you have [configured your
-microphone](/Hemera:UserGuide#Microphone "wikilink"), you can check
+=Quick sound check=
+After you have [[configured your microphone|Hemera:UserGuide#Microphone]], you can check
 sound recording and playing according to your configuration with the
 provided checker.
 It uses exactly your configuration the same way than speech and speech
@@ -127,7 +126,7 @@ It is recommended to use this tool and to record/play 2 sound files
 (without interrupting the checker) to ensure *newfile*
 [SoX](http://sox.sourceforge.net/) miscellaneous effect is working.
 If it is not the case, ensure to have [SoX v14.2 or
-later](/Third-party:Global#SoX_v14.2.2B "wikilink").
+later|Third-party:Global#SoX_v14.2.2B]].
 
 Output sample:
 
@@ -189,7 +188,7 @@ Single test
 
 We can see that "Test" word alone is recognized as "terrestre" (in
 French); which means you should [Create your own Speech Recognition
-Models](/Third-party:SpeechRecognition:Models:create "wikilink").
+Models|Third-party:SpeechRecognition:Models:create]].
 
 Thorough test
 -------------
@@ -264,7 +263,7 @@ We can see that it is well recognized from the first iteration.
 
 
 
-Go to [User Guide](/Hemera:UserGuide "wikilink")
+Go to [[User Guide|Hemera:UserGuide]]
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:user/en](/Category:user/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:user/en|Category:user/en]]

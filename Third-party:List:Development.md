@@ -27,5 +27,5 @@ For older version of Hemera, we've used:
     Subversion](http://subversion.apache.org/)
 
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:Developer/en](/Category:Developer/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:Developer/en|Category:Developer/en]]

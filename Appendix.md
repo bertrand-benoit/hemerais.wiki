@@ -58,7 +58,7 @@ For each, you can choose one of these ways to define it:
 for each third-party tools for which you have compiled source code (but
 if you have then installed them on your system). It is the case, for
 instance, if you have compiled [sphinx3 source
-code](/Third-party:SpeechRecognition#From_source]].
+code|Third-party:SpeechRecognition#From_source]].
 
 
 ==Hemera scripts availability== In this documentation, command lines are
@@ -100,6 +100,6 @@ element](/Appendix#Configuration_file]]
 **hemera.thirdParty.path**.
 By default, it corresponds to **/usr/share/hemera/ThirdParty**.
 
-[Category:HemeraBook/en|Category:HemeraBook/en]]
-[Category:admin/en|Category:admin/en]]
-[Category:user/en|Category:user/en]]
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:admin/en|Category:admin/en]]
+[[Category:user/en|Category:user/en]]

@@ -41,7 +41,7 @@ ensure:
 [Audacity](http://audacity.sourceforge.net/).
 
 You can then use the
-[soundChecker](/Hemera:QuickStart#Quick_sound_check "wikilink") provided
+[[soundChecker|Hemera:QuickStart#Quick_sound_check]] provided
 with Hemera to ensure your configuration is good.
 
 Camera/Webcam
@@ -50,7 +50,7 @@ Camera/Webcam
 (will come later)
 
 
-Back to [User Guide](/Hemera:UserGuide "wikilink")
+Back to [[User Guide|Hemera:UserGuide]]
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:user/en](/Category:user/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:user/en|Category:user/en]]

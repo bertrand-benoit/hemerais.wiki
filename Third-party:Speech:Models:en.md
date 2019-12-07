@@ -19,7 +19,7 @@ To setup it, follow these instructions:
     [en1](http://www.tcts.fpms.ac.be/synthesis/mbrola/dba/en1/en1-980910.zip)
     model
 -   unzip it, and move the language file to
-    [HEMERA_TP_PATH](/Appendix#HEMERA_TP_PATH "wikilink")/speech/data/language
+    [HEMERA_TP_PATH](/Appendix#HEMERA_TP_PATH]]/speech/data/language
 
 
 On **Debian-based distributions**, it is available with package
@@ -27,10 +27,10 @@ manager:
 sudo apt-get install mbrola-en1
 
 After voice model setup, check/update the following [configuration
-element](/Appendix#Configuration_file "wikilink")
+element](/Appendix#Configuration_file]]
 
 **`hemera.core.speech.mbrola.language`**`=en1`
 
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:admin/en](/Category:admin/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:admin/en|Category:admin/en]]

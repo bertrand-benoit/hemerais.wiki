@@ -23,7 +23,7 @@ You must install:
 -   Speech sound player: [SoX](http://sox.sourceforge.net/) (Hemera
     requires **v14.2.0** or later, if your operating system doesn't
     provide it, [install it from
-    source](/Third-party:Global#SoX_v14.2.2B "wikilink"))
+    source|Third-party:Global#SoX_v14.2.2B]])
 -   (optional) Fast incremental file transfer tool:
     [rsync](http://rsync.samba.org/)
 -   HTML to text converter: [html2text](http://www.mbayer.de/html2text)
@@ -34,9 +34,9 @@ yum install ant inotify-tools sox rsync html2text **Debian-based
 distributions**
 sudo apt-get install ant inotify-tools sox rsync html2text
 Check/update the following [configuration
-elements](/Appendix#Configuration_file "wikilink") (See [binary and
+elements](/Appendix#Configuration_file]] (See [binary and
 library
-paths](/Appendix#Binary_and_Library_paths_configuration "wikilink"))
+paths](/Appendix#Binary_and_Library_paths_configuration]])
 
 **`hemera.core.iomanager.inputMonitor.*`**
 **`hemera.core.iomanager.ioProcessorMonitor.*`**
@@ -50,7 +50,7 @@ To complete [Apache Ant](http://ant.apache.org) installation, you must:
 -   ensure ANT_HOME environment variable is [set on your
     system](http://ant.apache.org/manual/install.html#setup)
 -   **OR** define the [configuration
-    element](/Appendix#Configuration_file "wikilink")
+    element](/Appendix#Configuration_file]]
     **environment.ant.home**
 
 
@@ -72,7 +72,7 @@ After the installation of the version of your choice, you must:
 
 -   ensure JAVA_HOME environment variable is set on your system
 -   **OR** define the [configuration
-    element](/Appendix#Configuration_file "wikilink")
+    element](/Appendix#Configuration_file]]
     **environment.java.home**
 
 
@@ -102,7 +102,7 @@ default.
 You must install it from source, following these instructions:
 
 -   prepare your machine to [compile
-    source](/Third-party:Prepare_to_compile_Source#Needed_packages "wikilink")
+    source|Third-party:Prepare_to_compile_Source#Needed_packages]]
 -   download [v2.20](http://ftp.gnu.org/gnu/which/) of [GNU Which
     source](http://www.gnu.org/software/which/)
 -   compile and install:
@@ -122,19 +122,19 @@ If your operating system doesn't provide SoX v14.2.0 or later, you must
 install it from source, following these instructions:
 
 -   prepare your machine to [compile
-    source](/Third-party:Prepare_to_compile_Source#Needed_packages "wikilink")
+    source|Third-party:Prepare_to_compile_Source#Needed_packages]]
 -   download
     [v14.3.2](https://sourceforge.net/projects/sox/files/sox/14.3.2/) or
     later
 -   uncompress it in
-    ***[HEMERA_TP_PATH](/Appendix#HEMERA_TP_PATH "wikilink")/_fromSource***
+    ***[HEMERA_TP_PATH](/Appendix#HEMERA_TP_PATH]]/_fromSource***
     which has been created to help you keeping track on third-party
     tools you have installed for Hemera, and for more ease updating
-    [configuration file](/Appendix#Configuration_file "wikilink")
+    [configuration file](/Appendix#Configuration_file]]
     (sample gives ready-to-use paths)
 -   rename the directory from *sox-14.3.2* (or anything else) to *sox*,
     such a way you can use directly the [binary and library
-    paths](/Appendix#Binary_and_Library_paths_configuration "wikilink")
+    paths](/Appendix#Binary_and_Library_paths_configuration]]
     configuration provided by the sample
 -   configure
 
@@ -144,7 +144,7 @@ install it from source, following these instructions:
     [ALSA project](http://www.alsa-project.org/) or [Pulse
     Audio](http://www.pulseaudio.org/)). If it is NOT the case, ensure
     you have correctly prepared your machine to [compile
-    source](/Third-party:Prepare_to_compile_Source#Needed_packages "wikilink").
+    source|Third-party:Prepare_to_compile_Source#Needed_packages]].
     This is a report part sample:
 
 ` OPTIONAL DEVICE DRIVERS`
@@ -156,9 +156,9 @@ install it from source, following these instructions:
 `make -s`
 
 -   check/update your [configuration
-    file](/Appendix#Configuration_file "wikilink") 1/2 (See [binary and
+    file](/Appendix#Configuration_file]] 1/2 (See [binary and
     library
-    paths](/Appendix#Binary_and_Library_paths_configuration "wikilink")):
+    paths](/Appendix#Binary_and_Library_paths_configuration]]):
     -   add following paths, separated by colon, to **hemera.path.bin**
         (or get everything from configuration file sample):
         -   _fromSource/sox/src
@@ -169,10 +169,10 @@ install it from source, following these instructions:
 <!-- -->
 
 -   check/update your [configuration
-    file](/Appendix#Configuration_file "wikilink") 2/2:
+    file](/Appendix#Configuration_file]] 2/2:
 
 **`hemera.core.speech.soundPlayer.*`**
 **`hemera.core.speechRecognition.soundRecorder.*`**
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:admin/en](/Category:admin/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:admin/en|Category:admin/en]]

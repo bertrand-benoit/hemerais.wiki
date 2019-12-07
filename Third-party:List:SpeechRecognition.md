@@ -25,5 +25,5 @@ Speech recognition models creation
     Tool](http://lia.univ-avignon.fr/fileadmin/documents/Users/Intranet/chercheurs/bechet/download_fred.html)
 
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:Admin/en](/Category:Admin/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:Admin/en|Category:Admin/en]]

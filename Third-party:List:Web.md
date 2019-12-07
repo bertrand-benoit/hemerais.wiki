@@ -26,5 +26,5 @@ This is the list of third-party tools and how we currently use them:
     [Highcharts](http://www.highcharts.com)
 
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:Admin/en](/Category:Admin/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:Admin/en|Category:Admin/en]]

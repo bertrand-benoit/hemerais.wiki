@@ -71,7 +71,7 @@ Output sample:
     14/05/11 16:56.58  [hemera]  Apache Tomcat stop ... ok
 
 
-Back to [User Guide](/Hemera:UserGuide "wikilink")
+Back to [[User Guide|Hemera:UserGuide]]
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:user/en](/Category:user/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:user/en|Category:user/en]]

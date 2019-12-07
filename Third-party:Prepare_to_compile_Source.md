@@ -9,7 +9,7 @@ Why compiling source code ?
 According to your Operating System distribution/version, and your Hemera
 use, you may need compiling source code of some third-party tools.
 For instance, it is the case if you want to install
-[cmusphinx3](/Third-party:SpeechRecognition#From_source "wikilink") from
+[cmusphinx3|Third-party:SpeechRecognition#From_source]] from
 source code, or for Debian-like distribution to install [GNU version of
 which](http://www.gnu.org/software/which/).
 ==Needed packages== This is the needed packages:
@@ -35,6 +35,6 @@ yum install glibc-devel.i686 libsndfile.i686 libsndfile-devel.i686
 **Debian-based distributions**
 sudo apt-get install lib32gcc1 libc6-dev-i386 gcc-multilib
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:admin/en](/Category:admin/en "wikilink")
-[Category:Developer/en](/Category:Developer/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:admin/en|Category:admin/en]]
+[[Category:Developer/en|Category:Developer/en]]

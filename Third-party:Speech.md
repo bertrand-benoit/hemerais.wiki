@@ -21,7 +21,7 @@ yum install espeak **Debian-based distributions**
 
 
 Check/update the following [configuration
-elements](/Appendix#Configuration_file "wikilink")
+elements](/Appendix#Configuration_file]]
 
 **`hemera.core.speech.tool.*`**
 
@@ -45,14 +45,14 @@ To get it, follow these instructions:
 -   download the
     [binary](http://www.tcts.fpms.ac.be/synthesis/mbrola/bin/pclinux/mbr301h.zip)
 -   rename the wanted version to
-    [HEMERA_TP_PATH](/Appendix#HEMERA_TP_PATH "wikilink")/speech/bin/mbrola
+    [HEMERA_TP_PATH](/Appendix#HEMERA_TP_PATH]]/speech/bin/mbrola
 
 
 On Debian-based distributions, mbrola binary and data files are
 available with package manager:
 sudo apt-get install mbrola
 After mbrola setup, check/update the following [configuration
-element](/Appendix#Configuration_file "wikilink")
+element](/Appendix#Configuration_file]]
 
 **`hemera.core.speech.mbrola.path`**
 
@@ -61,7 +61,7 @@ espeak and mbrola compatibility
 
 **Important**: with **espeak v1.44** and newer, you must use the new
 option *--pho* to work with **mbrola**; check/update the following
-[configuration element](/Appendix#Configuration_file "wikilink")
+[configuration element](/Appendix#Configuration_file]]
 
 **`hemera.core.speech.tool.options`**
 
@@ -71,8 +71,8 @@ Models
 You can use any model compatible with mbrola.
 
 This is specific instructions for tested models:
-[English](/Third-party:Speech:Models:en "wikilink"),
-[French](/Third-party:Speech:Models:fr "wikilink")
+[English|Third-party:Speech:Models:en]],
+[French|Third-party:Speech:Models:fr]]
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:admin/en](/Category:admin/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:admin/en|Category:admin/en]]

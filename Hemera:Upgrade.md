@@ -15,8 +15,7 @@ Since Hemera v0.2, an automatic updater is provided.
 
 
 =Upgrade from source code= **Developers** and **contributors** can read
-how to [upgrade from source
-code](/Hemera:Upgrade_for_developer "wikilink").
+how to [[upgrade from source code|Hemera:Upgrade_for_developer]].
 
 
 
@@ -28,7 +27,7 @@ Install new third-party tools
 
 ### 0.2
 
--   [Tomcat](/Third-party:Web "wikilink")
+-   [Tomcat|Third-party:Web]]
 
 Update your configuration file
 ------------------------------
@@ -41,5 +40,5 @@ and update your configuration file consequently:
 
 `diff "$HOME/.hemera/hemera.conf" config/hemera.conf.sample`
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:admin/en](/Category:admin/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:admin/en|Category:admin/en]]

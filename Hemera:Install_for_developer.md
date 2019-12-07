@@ -21,13 +21,13 @@ Hemera, but you may adapt them to work on another IDE.
 ==Install development and build tools==
 
 -   install [Git](http://git-scm.com/)
--   install [Java Development Kit](/Third-party:Global#Java "wikilink")
+-   install [Java Development Kit|Third-party:Global#Java]]
 -   install [Apache
-    Ant](/Third-party:Global#Tools_available_with_package_manager "wikilink")
+    Ant|Third-party:Global#Tools_available_with_package_manager]]
 -   install [Eclipse](http://eclipse.org) from site version or your OS
     package manager
 -   install a dedicated binary version of
-    [Tomcat](/Third-party:Web "wikilink") **\***
+    [Tomcat|Third-party:Web]] **\***
 -   install Eclipse plugins:
     -   [EGit](http://eclipse.org/egit/) with built-in Eclipse package
         manager
@@ -43,7 +43,7 @@ Hemera, but you may adapt them to work on another IDE.
 -   install a dedicated binary version of Tomcat where you want, and
     then, after having got Hemera source code, create a symbolic link
     named
-    [HEMERA_TP_PATH](/Appendix#HEMERA_TP_PATH "wikilink")/webServices/bin/tomcat,
+    [HEMERA_TP_PATH](/Appendix#HEMERA_TP_PATH]]/webServices/bin/tomcat,
     to the Tomcat installation
 -   wait before installing Tomcat and configuring Sysdeo Eclipse Tomcat
     Launcher (but you still need to install it now) until you get source
@@ -56,7 +56,7 @@ Prepare to install third-party tools
 
 Some third-party tools needs C/C++ compilation, you should [prepare your
 Operating System to compile source
-code](/Third-party:Prepare_to_compile_Source "wikilink").
+code|Third-party:Prepare_to_compile_Source]].
 
 
 =Get the source code=
@@ -80,7 +80,7 @@ Command line
 If you don't want to use an IDE, you can get everything with following
 commands:
 
-`cd `[`HEMERA_ROOT_PATH`](/Appendix#HEMERA_ROOT_PATH "wikilink")
+`cd `[`HEMERA_ROOT_PATH`](/Appendix#HEMERA_ROOT_PATH]]
 
 For read-only access:
 
@@ -119,5 +119,5 @@ For instance:
 
 `-Dhemera.log.file="/path/to/logFile"`
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:Developer/en](/Category:Developer/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:Developer/en|Category:Developer/en]]

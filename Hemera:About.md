@@ -32,7 +32,7 @@ Initially, the targets are English and French.
 
 
 **License**
-[<File:GPLv3.png>](/File:GPLv3.png "wikilink") Hemera is developed under
+[<File:GPLv3.png>](/File:GPLv3.png]] Hemera is developed under
 the [GNU General Public License version 3.0
 (GPLv3)](http://www.gnu.org/licenses/gpl.html).
 
@@ -44,7 +44,7 @@ day and one of the Protogenoi or primordial deities.
 
 
 **Support This Project**
-[<File:Project-support.jpg>](/File:Project-support.jpg "wikilink") [Make
+[<File:Project-support.jpg>](/File:Project-support.jpg]] [Make
 a donation](http://sourceforge.net/donate/index.php?group_id=342179).
 All donations will be used to invest in hardware allowing to improve
 Hemera (webcam, microphone, components dedicated to robotics or domotics
@@ -56,5 +56,5 @@ You can contact us on [Hemera
 Forum](https://sourceforge.net/projects/hemerais/forums).
 You can [send an e-mail](mailto:hemerais@bertrand-benoit.net).
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:user/en](/Category:user/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:user/en|Category:user/en]]

@@ -9,5 +9,5 @@ permalink: /Hemera:Upgrade_for_developer/
 
 ***This page will be updated asap***.
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:developer/en](/Category:developer/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:developer/en|Category:developer/en]]

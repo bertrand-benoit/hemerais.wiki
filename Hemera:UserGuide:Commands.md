@@ -4,13 +4,12 @@ permalink: /Hemera:UserGuide:Commands/
 ---
 
 In **'normal** mode', Hemera will answer to your request, for any
-[recognized
-commands](/Hemera:Features#Recognized_commands "wikilink").
+[[recognized commands|Hemera:Features#Recognized_commands]].
 If a command is not understood, Hemera will say an error message.
 
-=Activate 'normal' mode= To activate **'normal** mode' (for instance
-after having played with [parot
-mode](/Hemera:UserGuide:Parrot "wikilink")), say
+=Activate 'normal' mode=
+To activate **'normal** mode' (for instance
+after having played with [[parot mode|Hemera:UserGuide:Parrot]]), say
 For English language
 
 ` mode parrot`
@@ -20,7 +19,8 @@ For French language
 ` mode perroquet`
 
 
-=Search definition= You can ask Hemera to search a definition, why not
+=Search definition=
+You can ask Hemera to search a definition, why not
 the one of *Artificial Intelligence*, *Consciousness* or *Evolution* ?
 For English language
 
@@ -57,7 +57,7 @@ For English or French languages
 ` stop`
 
 
-Back to [User Guide](/Hemera:UserGuide "wikilink")
+Back to [[User Guide|Hemera:UserGuide]]
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:user/en](/Category:user/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:user/en|Category:user/en]]

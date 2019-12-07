@@ -54,5 +54,5 @@ Car
 -   GPS
 -   mobile phone (messages count, messages read, call ...)
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:Developer/en](/Category:Developer/en "wikilink")
+[[Category:HemeraBook/en|Category:HemeraBook/en]]
+[[Category:Developer/en|Category:Developer/en]]
