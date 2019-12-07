@@ -1,8 +1,3 @@
----
-title: Appendix
-permalink: /Appendix/
----
-
 Notion
 ======
 
@@ -23,15 +18,14 @@ These pages use the notion of **configuration elements** which refers to
 elements which can be defined in either one of these configuration
 files.
 
-You can see [Configuring
-Hemera](/Hemera:Install#Configure "wikilink").
+You can see [[Configuring Hemera|Hemera:Install#Configure]].
 ==Binary and Library paths configuration== If you are not familiar with
 **PATH** and **LD_LIBRARY_PATH** environment variables, see [\*nix
 environment
 variables](http://en.wikipedia.org/wiki/Environment_variable#Examples_of_Unix_environment_variables).
 
 For better ease of use, Hemera configuration file provides two
-[configuration elements](/Appendix#Configuration_file "wikilink") to
+[configuration elements](/Appendix#Configuration_file]] to
 define some directory paths to add automatically to **PATH** or
 **LD_LIBRARY_PATH** environment variables
 
@@ -42,18 +36,18 @@ define some directory paths to add automatically to **PATH** or
 The syntax is a colon-separated list of directories.
 You can use the '\*' wildcard if path can vary according to situation
 (like it is the case with
-[SphinxTrain](/Third-party:SpeechRecognition#From_source "wikilink")
+[[SphinxTrain|Third-party:SpeechRecognition#From_source]]
 *bin-XX* sub-directory). Hemera scripts will dynamically complete paths
 when starting.
 
-In [configuration file](/Appendix#Configuration_file "wikilink"), there
+In [configuration file](/Appendix#Configuration_file]], there
 is various configuration elements named **hemera.\*.path** allowing to
 define third-party tools to use.
 For each, you can choose one of these ways to define it:
 
 -   specify the full path of the tool
 -   specify a path relative to
-    [HEMERA_TP_PATH](/Appendix#HEMERA_TP_PATH "wikilink")
+    [HEMERA_TP_PATH](/Appendix#HEMERA_TP_PATH]]
 -   specify simply the name of the tool if:
     -   it is available in the PATH environment variable (outside of
         Hemera)
@@ -64,14 +58,14 @@ For each, you can choose one of these ways to define it:
 for each third-party tools for which you have compiled source code (but
 if you have then installed them on your system). It is the case, for
 instance, if you have compiled [sphinx3 source
-code](/Third-party:SpeechRecognition#From_source "wikilink").
+code](/Third-party:SpeechRecognition#From_source]].
 
 
 ==Hemera scripts availability== In this documentation, command lines are
 usually given assuming Hemera scripts are available, which means parent
 directories are specified in
 **[$PATH](http://en.wikipedia.org/wiki/PATH_(variable))**, which is the
-case if you have [setup Hemera](/Hemera:Install#Setup "wikilink").
+case if you have [[setup Hemera|Hemera:Install#Setup]].
 
 After a **global setup**, Hemera scripts will be automatically available
 since next reboot. If you don't want to reboot, you can use:
@@ -102,10 +96,10 @@ HEMERA_TP_PATH
 The root directory of third-party project in which tools are installed
 (or symbolic links are created).
 It is defined with [configuration
-element](/Appendix#Configuration_file "wikilink")
+element](/Appendix#Configuration_file]]
 **hemera.thirdParty.path**.
 By default, it corresponds to **/usr/share/hemera/ThirdParty**.
 
-[Category:HemeraBook/en](/Category:HemeraBook/en "wikilink")
-[Category:admin/en](/Category:admin/en "wikilink")
-[Category:user/en](/Category:user/en "wikilink")
+[Category:HemeraBook/en|Category:HemeraBook/en]]
+[Category:admin/en|Category:admin/en]]
+[Category:user/en|Category:user/en]]
