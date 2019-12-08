@@ -1,8 +1,3 @@
----
-title: Hemera:Upgrade
-permalink: /Hemera:Upgrade/
----
-
 |             |
 |-------------|
 | __TOC__ |
@@ -27,7 +22,7 @@ Install new third-party tools
 
 ### 0.2
 
--   [Tomcat|Third-party:Web]]
+-   [[Tomcat|Third-party:Web]]
 
 Update your configuration file
 ------------------------------

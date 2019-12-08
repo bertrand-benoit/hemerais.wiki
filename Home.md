@@ -5,6 +5,8 @@ applications in daily tasks, domotics and robotics.
 It is developed under [GNU General Public License version 3.0
 (GPLv3)](http://www.gnu.org/licenses/gpl.html).
 
+N.B.: this documentation is still being imported and converted from its original Media Wiki version.
+
 [[Read more|Hemera:About]] ...
 
 
@@ -12,7 +14,7 @@ It is developed under [GNU General Public License version 3.0
 |:------------:|:------------:|:------------:|:------------:|
 |[[Features\|Hemera:Features]]|[[Install Hemera\|Hemera:Install]]|[[Get Hemera source code\|Hemera:Install_for_developer]]|[[List of third-party Tools\|Third-party:List]]|
 [[Quick Start\|Hemera:QuickStart]]|[[Install third-party tools\|Third-party]]|[[List of development and Build Tools\|Third-party:List:Development]]|[[Create your own Speech Recognition Models\|Third-party:SpeechRecognition:Models:create]]
-[[User Guide\|Hemera:UserGuide]]|[[Upgrade Hemera\|Hemera:Upgrade]]|[[Main project ChangeLog](https://github.com/bertrand-benoit/hemerais/blob/master/Hemera/ChangeLog)||
+[[User Guide\|Hemera:UserGuide]]|[[Upgrade Hemera\|Hemera:Upgrade]]|[Main project ChangeLog](https://github.com/bertrand-benoit/hemerais/blob/master/Hemera/ChangeLog)||
 [[Troubleshooting\|Troubleshooting]]||[[Perspectives\|Hemera:Perspectives]]||
 
 
